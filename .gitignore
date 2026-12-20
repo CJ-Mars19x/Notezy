@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Editor / OS junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local environment and secrets (never commit real keys)
+.env
+.env.local
+.env.*.local
+*.secret

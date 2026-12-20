@@ -1,0 +1,10 @@
+{
+  "name": "notezy",
+  "version": "1.0.1",
+  "private": true,
+  "description": "Local-first notes app with optional Supabase cloud sync",
+  "scripts": {
+    "start": "npx --yes serve .",
+    "dev": "npx --yes serve ."
+  }
+}
