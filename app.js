@@ -14,8 +14,8 @@
 //      SUPABASE_ANON_KEY = Supabase → Project Settings → API → anon/public key
 //    NEVER paste the service_role / secret key here — it is unsafe in browser code.
 // ---------------------------------------------------------------------------
-const SUPABASE_URL = "";
-const SUPABASE_ANON_KEY = "";
+const SUPABASE_URL = "https://aqjdorruurwhypqtpijg.supabase.co";
+const SUPABASE_ANON_KEY = "sb_publishable_ajVkbebk-6DxOY78-vCigw_bugsZa4A";
 
 const $ = (id) => document.getElementById(id);
 const STORAGE_KEY = "notezy.notes.v1";
