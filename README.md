@@ -152,3 +152,7 @@ OAuth, add your local URL (e.g. `http://localhost:3000/**`) under
 
 Deploy the static files to Cloudflare Pages, Netlify, Vercel, or GitHub Pages.
 Supabase still hosts the database and auth; no always-on personal server is needed.
+
+## Website:
+
+https://notezy-six.vercel.app/
