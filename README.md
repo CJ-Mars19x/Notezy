@@ -152,24 +152,3 @@ OAuth, add your local URL (e.g. `http://localhost:3000/**`) under
 
 Deploy the static files to Cloudflare Pages, Netlify, Vercel, or GitHub Pages.
 Supabase still hosts the database and auth; no always-on personal server is needed.
-
-## 7. Publishing to GitHub
-
-The repository contains only static files. Before pushing, keep secrets out of
-the commit: the publishable/anon key is designed for browser code, but the
-**secret key must never be committed**, and `app.js` ships with the keys blank.
-
-```bash
-git init
-git add .
-git commit -m "Notezy: local-first notes app with optional Supabase sync"
-git branch -M main
-git remote add origin https://github.com/<your-username>/<repository-name>.git
-git push -u origin main
-```
-
-Create the empty repository on GitHub first (do not initialize it with a README
-if you want these files to be the initial commit). The first push may open a
-browser sign-in; on terminals without browser support, use a personal access
-token as the password. `.gitignore` excludes dependency folders, editor junk,
-and local environment files.
